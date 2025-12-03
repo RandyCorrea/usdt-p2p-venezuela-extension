@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USDT P2P Venezuela</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>USDT P2P Venezuela</h1>
+            <button id="refreshBtn" class="refresh-btn" title="Actualizar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" data-type="SELL">Compra</button>
+            <button class="tab-btn" data-type="BUY">Venta</button>
+        </div>
+
+        <!-- Main Rate Display -->
+        <div class="rate-card">
+            <div class="rate-label">Precio Ponderado</div>
+            <div class="rate-value" id="rateValue">
+                <span class="loading">Cargando...</span>
+            </div>
+            <div class="rate-subtitle">1 USDT = <span id="vesAmount">--</span> VES</div>
+        </div>
+
+        <!-- Last Update -->
+        <div class="last-update">
+            <span>Última actualización: <span id="lastUpdate">--</span></span>
+        </div>
+
+        <!-- Calculator -->
+        <div class="calculator">
+            <h2>Calculadora</h2>
+
+            <div class="calc-row">
+                <div class="calc-input-group">
+                    <label for="usdInput">USD</label>
+                    <input type="number" id="usdInput" placeholder="0.00" min="0" step="0.01">
+                </div>
+
+                <div class="swap-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 16V4M7 4L3 8M7 4l4 4M17 8v12m0 0l4-4m-4 4l-4-4" />
+                    </svg>
+                </div>
+
+                <div class="calc-input-group">
+                    <label for="vesInput">VES</label>
+                    <input type="number" id="vesInput" placeholder="0.00" min="0" step="0.01">
+                </div>
+            </div>
+
+            <div class="calc-info">
+                Tasa: <span id="calcRate">--</span> VES/USD
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <span>Datos de Binance P2P</span>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

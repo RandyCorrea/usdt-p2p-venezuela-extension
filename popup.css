@@ -1,0 +1,266 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  min-height: 500px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: #0B0E11;
+  color: #EAECEF;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #F0B90B;
+}
+
+.refresh-btn {
+  background: #1E2329;
+  border: 1px solid #2B3139;
+  border-radius: 6px;
+  padding: 8px;
+  cursor: pointer;
+  color: #EAECEF;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.refresh-btn:hover {
+  background: #2B3139;
+  border-color: #F0B90B;
+}
+
+.refresh-btn:active {
+  transform: rotate(180deg);
+}
+
+.refresh-btn.loading {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  background: #1E2329;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.tab-btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #848E9C;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: #EAECEF;
+  background: rgba(240, 185, 11, 0.1);
+}
+
+.tab-btn.active {
+  background: #F0B90B;
+  color: #0B0E11;
+}
+
+
+/* Rate Card */
+.rate-card {
+  background: linear-gradient(135deg, #1E2329 0%, #2B3139 100%);
+  border: 1px solid #2B3139;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.rate-label {
+  font-size: 12px;
+  color: #848E9C;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.rate-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #F0B90B;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rate-value .loading {
+  font-size: 18px;
+  color: #848E9C;
+}
+
+.rate-subtitle {
+  font-size: 14px;
+  color: #B7BDC6;
+}
+
+.rate-subtitle span {
+  color: #EAECEF;
+  font-weight: 600;
+}
+
+/* Last Update */
+.last-update {
+  text-align: center;
+  font-size: 11px;
+  color: #848E9C;
+  margin-bottom: 20px;
+}
+
+/* Calculator */
+.calculator {
+  background: #1E2329;
+  border: 1px solid #2B3139;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.calculator h2 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #EAECEF;
+  margin-bottom: 16px;
+}
+
+.calc-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.calc-input-group {
+  flex: 1;
+}
+
+.calc-input-group label {
+  display: block;
+  font-size: 11px;
+  color: #848E9C;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.calc-input-group input {
+  width: 100%;
+  background: #0B0E11;
+  border: 1px solid #2B3139;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 16px;
+  color: #EAECEF;
+  font-variant-numeric: tabular-nums;
+  transition: all 0.2s ease;
+}
+
+.calc-input-group input:focus {
+  outline: none;
+  border-color: #F0B90B;
+  box-shadow: 0 0 0 2px rgba(240, 185, 11, 0.1);
+}
+
+.calc-input-group input::placeholder {
+  color: #474D57;
+}
+
+.swap-icon {
+  color: #848E9C;
+  margin-top: 20px;
+}
+
+.calc-info {
+  text-align: center;
+  font-size: 12px;
+  color: #848E9C;
+  margin-top: 12px;
+}
+
+.calc-info span {
+  color: #F0B90B;
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 11px;
+  color: #474D57;
+  padding-top: 12px;
+  border-top: 1px solid #2B3139;
+}
+
+/* Error State */
+.error {
+  background: #2B1F1F;
+  border: 1px solid #5E3A3A;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+  color: #F6465D;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0E11;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2B3139;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #474D57;
+}

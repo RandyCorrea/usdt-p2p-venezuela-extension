@@ -1,0 +1,15 @@
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="16" height="16" fill="#0B0E11" rx="3"/>
+  
+  <!-- Circle -->
+  <circle cx="8" cy="8" r="6" fill="url(#goldGradient)"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCD535;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0B90B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
